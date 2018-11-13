@@ -114,13 +114,13 @@ FUNCION sumar(int numero1, int numero2){
 ```
 
 ### REPRESENTACIÓN GRÁFICA DE LOS AUTÓMATAS
-![automatas](/uploads/1d6c5cd5a34ef2e6d03e3c7779b7ada5/automatas.png)
+![automatas](https://github.com/fabidick22/analyzer/blob/master/images/automatas.png)
 
 ### TABLA DE TOKEN
-![Captura](/uploads/5e683c8f647982567b1c043379661d51/Captura.PNG)
+![Captura](https://github.com/fabidick22/analyzer/blob/master/images/Captura.PNG)
 
 ### TABLA DE TRANSICIONES
-![tablaTransiciones](/uploads/fa4718ebc627687a16e7d4b4b1c358d9/tablaTransiciones.PNG)
+![tablaTransiciones](https://github.com/fabidick22/analyzer/blob/master/images/tablaTransiciones.PNG)
 
 ### EJEMPLO DE CÓDIGO VALIDADO
 
